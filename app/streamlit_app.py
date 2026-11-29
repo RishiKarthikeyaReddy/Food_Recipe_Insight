@@ -28,14 +28,7 @@ with open("Assets/style.css") as css_file:
 # Project title
 st.title("🍽️ Food Recipe Insight")
 st.subheader("Recipe Analysis and Intelligent Ranking System")
-st.write(
-    "Food Recipe Insight is an interactive data science application "
-    "that explores Food.com recipe and user interaction data. "
-    "It analyzes recipe ratings using Average Rating, Median Rating, "
-    "and Bayesian Weighted Rating to generate meaningful recipe rankings. "
-    "Users can explore recipe insights, compare ranking methods, "
-    "and discover highly rated recipes through interactive visualizations."
-)
+
 
 # Load datasets
 recipes_path = "data/raw/RAW_recipes.csv"

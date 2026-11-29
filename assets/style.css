@@ -81,3 +81,26 @@ p {
     background-color: white;
 }
 
+/* Make recipe search text visible */
+.stTextInput input {
+    color: #222222 !important;
+}
+
+/* Make placeholder text darker */
+.stTextInput input::placeholder {
+    color: #555555 !important;
+    opacity: 1 !important;
+}
+
+/* Make the information banner text visible */
+[data-testid="stAlert"] p {
+    color: #FFFFFF !important;
+}
+
+/* Make the information banner icon visible */
+[data-testid="stAlert"] svg {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+}
+
+
